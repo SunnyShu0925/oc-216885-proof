@@ -1,0 +1,20 @@
+$ node --import tsx/esm proof.mts   # revision a039673 (before sentinel fix)
+shape 52core x 40x33 (no collision)
+  bytes=4096  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+shape 52core x 300x1 (no collision)
+  bytes=4092  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+shape 52core x openclaw-server-200 (collision)
+  bytes=1280  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+
+$ node --import tsx/esm proof-detail.mts   # collision shape, full line
+bytes: 75
+coreVisible: 0 / 52
+messageVisible: false
+openclaw__op_0 visible: false
+openclaw (200 tools) summary: false
+openclaw (252 tools) summary: false
+full line length: 75
+line: Deferred searchable OpenClaw dynamic tools available: openclaw (253 tools).

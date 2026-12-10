@@ -1,0 +1,20 @@
+$ node --import tsx/esm proof.mts   # head 1a49d2d33a7 (fix)
+shape 52core x 40x33 (no collision)
+  bytes=4096  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+shape 52core x 300x1 (no collision)
+  bytes=4092  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+shape 52core x openclaw-server-200 (collision)
+  bytes=1280  coreVisible=52/52  messageVisible=true  summaryFirst=false
+  line=Deferred searchable OpenClaw dynamic tools available: openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.c
+
+$ node --import tsx/esm proof-detail.mts   # collision shape, full line
+bytes: 1279
+coreVisible: 52 / 52
+messageVisible: true
+openclaw__op_0 visible: false
+openclaw (200 tools) summary: true
+openclaw (252 tools) summary: false
+full line length: 1279
+line: Deferred searchable OpenClaw dynamic tools available: openclaw (200 tools), openclaw.core_tool_0, openclaw.core_tool_1, openclaw.core_tool_10, openclaw.core_tool_11, openclaw.core_tool_12, openclaw.core_tool_13, openclaw.core_tool_14, openclaw.core_tool_15, openclaw.core_tool_16, openclaw.core_tool_17, openclaw.core_tool_18, openclaw.core_tool_19, openclaw.core_tool_2, openclaw.core_tool_20, openclaw.core_tool_21, openclaw.core_tool_22, openclaw.core_tool_23, openclaw.core_tool_24, openclaw.core_tool_25, openclaw.core_tool_26, openclaw.core_tool_27, openclaw.core_tool_28, openclaw.core_tool_29, openclaw.core_tool_3, openclaw.core_tool_30, openclaw.core_tool_31, openclaw.core_tool_32, openclaw.core_tool_33, openclaw.core_tool_34, openclaw.core_tool_35, openclaw.core_tool_36, openclaw.core_tool_37, openclaw.core_tool_38, openclaw.core_tool_39, openclaw.core_tool_4, openclaw.core_tool_40, openclaw.core_tool_41, openclaw.core_tool_42, openclaw.core_tool_43, openclaw.core_tool_44, openclaw.core_tool_45, openclaw.core_tool_46, openclaw.core_tool_47, openclaw.core_tool_48, openclaw.core_tool_49, openclaw.core_tool_5, openclaw.core_tool_50, openclaw.core_tool_51, openclaw.core_tool_6, openclaw.core_tool_7, openclaw.core_tool_8, openclaw.core_tool_9, openclaw.message.
